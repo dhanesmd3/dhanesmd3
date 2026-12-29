@@ -1,0 +1,34 @@
+{
+  "login": "dhanesmd3",
+  "name": "DHANES",
+  "tagline": "Informatics student at ITB · Web developer",
+  "timezone": "Asia/Jakarta",
+  "place": "BANDUNG, ID",
+  "home": { "lat": -6.9, "lon": 107.6 },
+  "skipLanguages": ["Jupyter Notebook"],
+  "specs": [
+    ["BASED", "Bandung, Indonesia"],
+    ["STUDY", "Informatics, ITB"],
+    ["FOCUS", "Full-stack web"],
+    ["NEXT", "AI / ML engineering"],
+    ["STATUS", "Open to internships", "live"]
+  ],
+  "stack": [
+    ["LANGUAGES", [["typescript", "TypeScript"], ["javascript", "JavaScript"], ["python", "Python"], ["openjdk", "Java"], ["kotlin", "Kotlin"], ["cplusplus", "C / C++"]]],
+    ["FRONTEND", [["nextdotjs", "Next.js"], ["react", "React"], ["svelte", "SvelteKit"], ["tailwindcss", "Tailwind"], ["vite", "Vite"], ["jetpackcompose", "Compose"]]],
+    ["BACKEND", [["nodedotjs", "Node.js"], ["express", "Express"], ["fastapi", "FastAPI"], ["supabase", "Supabase"], ["postgresql", "Postgres"], ["redis", "Redis"]]],
+    ["AI + DATA", [["claude", "Claude API"], ["googlegemini", "Gemini API"], ["ollama", "Ollama"], ["scikitlearn", "scikit-learn"], ["pandas", "pandas"], ["numpy", "NumPy"]]],
+    ["WORKFLOW", [["git", "Git"], ["github", "GitHub"], ["docker", "Docker"], ["vercel", "Vercel"], ["vitest", "Vitest"], ["android", "Android"]]]
+  ],
+  "projects": [
+    { "id": "recomp-ai", "name": "Recomp AI", "text": ["Platform for building", "competition teams"], "tag": "STACK 2026 SEMIFINALIST", "url": "https://recomp-ai-b6d1.vercel.app" },
+    { "id": "panenpasti", "name": "PanenPasti", "text": ["Pre-orders for", "upcoming harvests"], "tag": "LOGICODIX TOP 8", "url": "https://panenpasti.vercel.app" },
+    { "id": "ronda", "name": "RONDA", "text": ["Anti-scam guardian", "for Android"], "tag": "HACKNUSA TOP 30", "url": "https://github.com/angseleong/RONDA" },
+    { "id": "dailytective", "name": "Dailytective", "text": ["A new detective", "case every day"], "tag": "DAILY GAME", "url": "https://dailytective.vercel.app" }
+  ],
+  "links": [
+    { "id": "portfolio", "label": "PORTFOLIO", "url": "https://portofolio-dhanes.vercel.app" },
+    { "id": "linkedin", "label": "LINKEDIN", "url": "https://www.linkedin.com/in/dhanesworo-muhammad-datiputro" },
+    { "id": "instagram", "label": "INSTAGRAM", "url": "https://www.instagram.com/dhanes.md" }
+  ]
+}

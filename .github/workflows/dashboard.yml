@@ -1,0 +1,35 @@
+name: Update dashboard
+
+on:
+  schedule:
+    - cron: "23 17,5 * * *" # 00:23 and 12:23 WIB
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["config.json", "scripts/**", ".github/workflows/dashboard.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dashboard
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Draw the dashboard
+        run: node scripts/generate.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if anything changed
+        run: |
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update dashboard"
+          git pull --rebase
+          git push

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="168" viewBox="0 0 420 168" role="img" aria-label="PanenPasti: Pre-orders for upcoming harvests"><title>PanenPasti: Pre-orders for upcoming harvests</title><style>
+text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;font-size:11px;fill:#10131a}
+.s{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:13px}
+.k{fill:#566076;font-size:10px;letter-spacing:.09em}.e{text-anchor:end}.m{text-anchor:middle}
+.d{fill:none;stroke:#10131a;stroke-linecap:round}.o{opacity:0.13}.a{stroke:#1e47b8}.r{stroke:#d14a12}
+.p{fill:#ffffff;fill-opacity:0.58;stroke:#1a2f63;stroke-opacity:0.14}
+.i{fill:#10131a}.g{fill:none;stroke:#1e47b8}.gd{fill:#1e47b8}
+.l{animation:l .5s ease-out backwards}@keyframes l{from{opacity:.12}}
+.b{animation:b 1.8s ease-in-out infinite}@keyframes b{50%{opacity:.3}}
+.f{animation:f 60s linear infinite}@keyframes f{to{stroke-dashoffset:-400}}
+@media(prefers-reduced-motion:reduce){*{animation-play-state:paused!important}.l,.b{animation:none!important}}
+</style><defs><radialGradient id="sphere" cx=".38" cy=".3" r=".8"><stop stop-color="#1e47b8" stop-opacity=".13"/><stop offset="1" stop-color="#1e47b8" stop-opacity=".015"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r=".8" fill="#1a2f63" fill-opacity=".15"/></pattern></defs><clipPath id="c"><rect width="420" height="168" rx="20"/></clipPath><g clip-path="url(#c)"><rect width="420" height="168" fill="#f0f3f8"/><rect width="420" height="168" fill="url(#grid)"/><g style="--t:#1e47b8;--m:#566076"><rect class="p" x="10.5" y="10.5" width="399" height="147" rx="18"/><g transform="translate(352 78)"><ellipse class="g f" rx="51" ry="18.700000000000003" transform="rotate(-24)" stroke-dasharray="2 5" stroke-opacity=".5"/><ellipse class="g f" rx="36" ry="13.200000000000001" transform="rotate(24)" stroke-dasharray="2 5" stroke-opacity=".5"/><ellipse class="g f" rx="21" ry="7.700000000000001" transform="rotate(72)" stroke-dasharray="2 5" stroke-opacity=".5"/><circle class="b" r="4" fill="#d14a12"/></g><text x="32" y="40" class="k">LOGICODIX TOP 8</text><text x="32" y="76" class="s" style="font-size:25px;font-weight:600">PanenPasti</text><text x="32" y="101" class="s" style="font-size:15px;fill:var(--m)">Pre-orders for</text><text x="32" y="120" class="s" style="font-size:15px;fill:var(--m)">upcoming harvests</text><text x="388" y="140" class="e" style="fill:var(--t)">OPEN ↗</text></g></g></svg>
