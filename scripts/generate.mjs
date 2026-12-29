@@ -198,7 +198,7 @@ function commitsPanel(x, y, w, h, d) {
   const { current, active } = d.streak, last = d.days.slice(-30);
   const pitch = (w - 40) / 29.6, max = Math.max(1, ...last.map(v => v.n));
   const label = current ? `STREAK ${current}D${active ? '' : ' · COMMIT TODAY TO KEEP IT'}` : active ? 'ACTIVE TODAY' : 'READY FOR THE NEXT ONE';
-  let s = panel(x, y, w, h) + heading(x, y, w, 'COMMITS', 'LAST 12 MONTHS') + bitmap(d.commits, x + 24, y + 50, 9, 7).svg;
+  let s = panel(x, y, w, h) + heading(x, y, w, 'CONTRIBUTIONS', 'LAST 12 MONTHS') + bitmap(d.contributions, x + 24, y + 50, 9, 7).svg;
   s += dots([[x + 24, y + 134]], 7, 'r b') + text(x + 36, y + 138, label);
   last.forEach((v, i) => { s += dots([[x + 23 + i * pitch, y + 162]], 6.4, i === 29 ? 'r' : '', ` stroke-opacity="${i === 29 ? 1 : v.n ? f1(.35 + .65 * v.n / max) : .13}"`); });
   return s + text(x + 20, y + 183, '30D AGO', 'k') + text(x + w - 20, y + 183, 'TODAY', 'k e');
@@ -268,7 +268,7 @@ function header(w, d) {
 }
 
 const vars = (t, body) => `<g style="--t:${t.acc};--m:${t.mute}">${body}</g>`;
-const label = d => `${cfg.login}: ${d.commits} commits in the last 12 months, ${d.repos} public repositories, top languages ${d.languages.map(l => l[0]).join(', ')}`;
+const label = d => `${cfg.login}: ${d.contributions} contributions in the last 12 months, ${d.repos} public repositories, top languages ${d.languages.map(l => l[0]).join(', ')}`;
 
 function dashboard(d, t) {
   const W = 840, stat = [['ACTIVE', 'DAYS / YEAR', d.activeDays], ['REPOS', 'PUBLIC', d.repos], ['FOLLOWERS', '', d.followers], ['STREAK', 'LONGEST', d.streak.longest]];
